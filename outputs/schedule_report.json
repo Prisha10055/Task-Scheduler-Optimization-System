@@ -1,0 +1,37 @@
+{
+  "plan": [
+    {
+      "task_id": "T1",
+      "res_id": "R1",
+      "start": 9,
+      "end": 13
+    },
+    {
+      "task_id": "T2",
+      "res_id": "R2",
+      "start": 34,
+      "end": 40
+    },
+    {
+      "task_id": "T3",
+      "res_id": "R1",
+      "start": 13,
+      "end": 15
+    },
+    {
+      "task_id": "T4",
+      "res_id": "R1",
+      "start": 33,
+      "end": 41
+    }
+  ],
+  "kpis": {
+    "tasks": 4,
+    "on_time_pct": 50.0,
+    "total_lateness_h": 9,
+    "utilization_h": {
+      "R1": 14,
+      "R2": 6
+    }
+  }
+}
